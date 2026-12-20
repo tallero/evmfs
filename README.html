@@ -364,44 +364,45 @@ alt="evmfs-zenity" />
 <p>The EVMFS is a core component of the <a
 href="http://www.humaninstrumentalityproject.org">Human Instrumentality
 Project</a>, of the <a
-href="https://github.com/themartiancompany/ur">Ur</a> application store
-for Life and <a
-href="https://github.com/themartiancompany/dogeos">DogeOS</a> and it is
-a pre-requirement for the <a
-href="https://github.com/themartiancompany/evm-gnupg"><em>OpenPGP on
-Ethereum</em></a> specification and the <a
-href="https://github.com/themartiancompany/evm-contracts-source-index"><em>EVM
+href="https://ur.humaninstrumentalityproject.org">Ur</a> application
+store for Life and <a
+href="https://dogeos.humaninstrumentalityproject.org">DogeOS</a> and it
+is a pre-requirement for the <a
+href="https://evm-gnupg.docs.humaninstrumentalityproject.org/openpgp-on-ethereum.html"><em>OpenPGP
+on Ethereum</em></a> specification and the <a
+href="https://evm-contracts-source-index.humaninstrumentalityproject.org"><em>EVM
 Contracts Source Index</em></a>, which allows Ethereum clients to
 perform contracts source verification on-chain natively without using a
 centralized explorer service.</p>
 <p>The EVMFS tree implementation is also known as the <a
-href="https://github.com/themartiancompany/evm-git"><em>Git on
+href="https://evm-git.humaninstrumentalityproject.org"><em>Git on
 Ethereum</em></a> specification.</p>
 <h3 id="installation">Installation</h3>
 <p>The EVMFS has been officially published on the <a
-href="https://github.com/themartiancompany/ur">Ur</a>, the uncensorable,
-distributed, permissionless Life and DogeOS user repository and
-application store, so it can be seamlessly installed by typing</p>
+href="https://ur.humanintrumentalityproject.org">Ur</a>, the
+uncensorable, distributed, permissionless Life and DogeOS user
+repository and application store, so it can be seamlessly installed by
+typing</p>
 <div class="sourceCode" id="cb4"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ur</span> evmfs</span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ur</span> <span class="dt">\</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  evmfs</span></code></pre></div>
 <p>Since the EVMFS is actually an Ur dependency, if you’re coming from a
 system not integrating or packaging the Ur, you may want to install a
 binary build from the <a
-href="https://github.com/themartiancompany/fur">Fur</a>, the fallback
+href="https://fur.humaninstrumentalityproject.org">Fur</a>, the fallback
 user repository.</p>
 <h4 id="building-from-source">Building from source</h4>
 <p>The project can be built and installed with GNU make.</p>
-<pre><code>cd \
-  evmfs
-make
+<pre><code>make
 make \
   install</code></pre>
 <p>A full list of its software dependencies can be found in its <a
-href="https://github.com/themartiancompany/ur">Ur</a> uncensorable and
-undeletable user repository and application store universal recipe,
-hosted on the file system itself. An HTTP mirror is provided on The
-Martian Company’s <a
-href="https://github.com/themartiancompany/evmfs-ur">Github</a>.</p>
+href="https://ur.humaninstrumentalityproject.org">Ur</a> uncensorable
+and undeletable user repository and application store <a
+href="https://ur.man.humaninstrumentalityproject.org/UniversalRecipes.html">universal
+recipe</a>, hosted on the file system itself. An HTTP mirror is provided
+on The Martian Company’s Github namespace on <a
+href="https://github.com/themartiancompany/evmfs-ur"><code>themartiancompany/evmfs-ur</code></a>.</p>
 <p>The <a
 href="https://github.com/themartiancompany/evmfs.js"><code>evmfs.js</code></a>
 Javascript reference implementation, included in the submodle at
@@ -412,23 +413,36 @@ href="https://npmjs.com/package/evmfs.js">NPM Registry</a> using
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> <span class="dt">\</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  install <span class="dt">\</span></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;evmfs&quot;</span></span></code></pre></div>
+<p>A mirror of the source code is available on The Martian Company’s
+Github on <a
+href="https://github.com/themartiancompany/evmfs"><code>themartiancompany/evmfs</code></a>.</p>
 <h3 id="documentation">Documentation</h3>
-<p>Documentation is available in the <a
-href="https://github.com/themartiancompany/evmfs-docs"><code>docs</code></a>
-sibmodule directory and it upon installation is placed onto the
-<code>&lt;data-dir&gt;/doc/evmfs</code> directory.</p>
+<p>EVMFS documentation in HTML format can be consulted in HTTP on <a
+href="https://evmfs.docs.humaninstrumentalityproject.org"><code>evmfs.docs.humaninstrumentalityproject.org</code></a>.</p>
+<p>A mirror of the documentation is published on the <a
+href="https://themartiancompany.github.io/evmfs-docs">Github pages</a>
+of the <code>docs</code> documentation source code submodule Github
+mirror from The Martian Company at <a
+href="https://github.com/themartiancompany/evmfs-docs"><code>evmfs-docs</code></a>.</p>
+<p>The static binary repository, containing logo, screenshot and
+artworks is available for browsing on <a
+href="https://evmfs.data.humaninstrumentalityproject.org"><code>evmfs.data.humaninstrumentalityproject.org</code></a>
+and it’s correspondent to the <a
+href="https://github.com/themartiancompany/evmfs-data"><code>data</code></a>
+submodule in the source code repository.</p>
 <h4 id="manuals">Manuals</h4>
-<p>Upon installation, manual can be consulted by typing:</p>
+<p>Manual entries can be consulted using the <code>man</code> utility
+and are automatically installed with the program.</p>
 <div class="sourceCode" id="cb7"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>  <span class="fu">man</span> <span class="dt">\</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    evmfs</span></code></pre></div>
-<p>The <code>rst</code> source files are located in the <a
-href="https://github.com/themartiancompany/evmfs-man"><code>man</code></a>
-submodule repository directory.</p>
-<p>All programs manuals have been made available in HTML format and are
-hosted on the manuals’ submodule repository’s <a
-href="https://themartiancompany.github.io/evmfs-man">Github
-pages</a>.</p>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">man</span> <span class="dt">\</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  evmfs</span></code></pre></div>
+<p>The program manuals can be browsed in HTML format on <a
+href="https://evmfs.man.humaninstrumentalityproject.org"><code>evmfs.man.humaninstrumentalityproject.org</code></a>.</p>
+<p>A mirror is available on the <a
+href="https://themartiancompany.github.io/evmfs-man">Github Pages</a>.
+of the <code>man</code> documentation source code submodule Github
+mirror from The Martian Company at <a
+href="https://github.com/themartiancompany/evmfs-man"><code>evmfs-man</code></a>.</p>
 <h3 id="standardization">Standardization</h3>
 <p>The EVMFS has been proposed both as an Ethereum standard and as
 Internet standard. You can follow the development of those processes at
@@ -449,5 +463,8 @@ much appreciated.</p>
 <h2 id="license">License</h2>
 <p>The Ethereum Virtual File System is released under the terms of the
 GNU Affero General Public License Version 3.</p>
+<ul>
+<li><a href="AUTHORS.html">EVMFS Authors</a></li>
+</ul>
 </body>
 </html>
